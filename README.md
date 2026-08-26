@@ -12,7 +12,7 @@ Building AI-native products end-to-end — from LLM cost dashboards to autonomou
 
 **Featured**
 
-• **[TokenSense](https://github.com/Siddhant2713/TokenSense)** — Tracks AI/cloud spend in real time, flags waste, and estimates the savings.
+
 
 • **[SalesAgent](https://github.com/Siddhant2713/SalesAgent)** — Researches leads, writes and sends personalized outreach emails, tracks replies.
 
