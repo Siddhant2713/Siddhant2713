@@ -30,4 +30,4 @@ TypeScript · Python · React · FastAPI · Node/Express · Supabase/Postgres ·
 
 **Elsewhere**
 
-[X](https://x.com/SiddhantS2731) · [LinkedIn](https://www.linkedin.com/in/siddhant-sawant-991814315)
+[X](https://x.com/SiddhantS2731) · [LinkedIn](https://www.linkedin.com/in/siddhant-sawant-991814315) . [Website](https://siddhant27.vercel.app/)
